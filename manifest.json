@@ -1,0 +1,13 @@
+{
+  "background_color": "#ffffff",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "拾光相簿",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "拾光相簿",
+  "start_url": "/",
+  "theme_color": "#1200ff",
+  "description": "專為情侶與家庭設計的 AI 雲端共享相簿",
+  "lang": "zh"
+}
